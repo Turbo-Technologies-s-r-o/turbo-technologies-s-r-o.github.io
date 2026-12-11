@@ -69,6 +69,7 @@ footer{padding:36px 0;color:var(--muted);font-size:15px}
 <a class="prod" href="#case-package"><b>TurboNexus: engineering package</b><span>From 3D models to a review-ready package: model check, strength, drawings, job cards, compliance documents and a sign-off page, all from one data chain.</span><i>See the case →</i></a>
 <a class="prod" href="#case-beam"><b>TurboNexus Mechanical</b><span>Beam and shell models with transparent maths: stresses, deflections, reactions and an explicit list of what the model leaves out.</span><i>See the case →</i></a>
 <a class="prod" href="#case-cfd"><b>TurboNexus CFD</b><span>Wind and air flow around a real assembly straight from the STEP model: automatic grid, Euler solution with a Godunov-type scheme, forces and moments, and a correction by member shape checked against known flows.</span><i>See the case →</i></a>
+<a class="prod" href="#case-blade"><b>TurboNexus CAM: from calculation to the machine</b><span>A compressor blade carried through one data chain: aerodynamic sections, solid model, stress, 5-axis spiral milling for Heidenhain TNC 640, and an automatic check of every NC program before metal is cut.</span><i>See the case →</i></a>
 <a class="prod" href="nexus-pdm-demo.html"><b>TurboNexus PDM</b><span>A parts register kept in step with the model: structure, revisions, and change notices that wait for an engineer to close the checks before release.</span><i>Open the live demo →</i></a>
 <a class="prod" href="#case-ae"><b>TurboNexus AE: tenders and document-heavy work</b><span>The PDM idea carried over to whole processes: a 400-page RFP becomes traceable requirements, fuel, equipment and site checks, change impact, a frozen configuration and a plan for design, shop, logistics and commissioning.</span><i>See the case →</i></a>
 <a class="prod" href="#case-sas"><b>sasnet: secondary air systems</b><span>A 1D network method for cooling flows, seal leakage, cavity pressures and rotor axial thrust. Open source (Apache-2.0), consistent with tools used in EASA Part 21 and CS-E work.</span><i>See the case →</i></a>
@@ -128,6 +129,20 @@ footer{padding:36px 0;color:var(--muted);font-size:15px}
 <p class="lead" style="margin-top:14px"><a href="nexus-cfd.html">How the Euler solution works</a>: equations, grid, scheme, boundaries, checks and limits.</p>
 <p class="note">Preliminary inviscid estimate, not a wind load according to a standard. The video was recorded with the first tuning table (649 N).</p>
 <p class="fp"><b>First principles:</b> conservation of mass, momentum and energy (Euler equations), a Riemann problem on every cell face (Godunov), Riemann invariants at the open boundaries.</p>
+</article>
+
+<article class="case" id="case-blade">
+<h3>Compressor blade, stage 1: one digital thread to the machine</h3>
+<video class="teaser" controls preload="none" playsinline poster="turbonexus-blade-poster.jpg">
+<source src="turbonexus-blade.mp4" type="video/mp4">
+</video>
+<ul class="pts">
+<li><b>7 sections</b>velocity triangles from the engine cycle, airfoils stacked on centroids, rounded edges, fillet to the platform</li>
+<li><b>185 MPa</b>centrifugal stress at the root at 9 720 rpm; Ti-6Al-4V, safety factor about 4.5</li>
+<li><b>96 000 blocks</b>5-axis spiral milling, tip to root, both sides at once; the automatic check found 13 rapid moves through the part before the program reached the machine</li>
+</ul>
+<p class="note">Demonstration case: cutting data and machine kinematics are to be confirmed on the actual machine; the vision inspection runs as a pilot cell.</p>
+<p class="fp"><b>First principles:</b> Euler turbine equation and velocity triangles, centrifugal load integrated along the span, ball-cutter offset geometry, and a check of every rapid move against the part.</p>
 </article>
 
 <article class="case" id="case-ae">
