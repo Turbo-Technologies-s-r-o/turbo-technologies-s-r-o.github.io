@@ -149,6 +149,11 @@ footer{padding:36px 0;color:var(--muted);font-size:15px}
 <li><b>185 MPa</b>centrifugal stress at the root at 9 720 rpm; Ti-6Al-4V, safety factor about 4.5</li>
 <li><b>96 000 blocks</b>5-axis spiral milling, tip to root, both sides at once; the automatic check found 13 rapid moves through the part before the program reached the machine</li>
 </ul>
+<ul class="pts">
+<li><b>Campbell</b>natural frequencies of the 7-section beam model with centrifugal stiffening; low engine orders clear, two crossings near the top of the operating range flagged for a full FE model</li>
+<li><b>Fail-closed</b>process dimension chains, 3-2-1 setup and clamping check; without confirmed cutting data the program is not released to the machine</li>
+</ul>
+<p class="lead" style="margin-top:14px"><b>We are working on it:</b> full FE modal analysis with root and disc flexibility, densified tool vectors on the thin edges, the dimension-chain module for any part, and a pilot run on the machine. Updates will follow here.</p>
 <p class="note">Demonstration case: cutting data and machine kinematics are to be confirmed on the actual machine; the vision inspection runs as a pilot cell.</p>
 <p class="fp"><b>First principles:</b> Euler turbine equation and velocity triangles, centrifugal load integrated along the span, ball-cutter offset geometry, and a check of every rapid move against the part.</p>
 </article>
